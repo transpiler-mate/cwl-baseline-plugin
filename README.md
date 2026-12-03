@@ -25,6 +25,10 @@ A standalone plugin implementing the public `transpiler-mate-api` contract.
 It compares every Process in two resolved CWL documents and produces an
 explainable JSON baseline report with a minimum SemVer increment.
 
+> [!IMPORTANT]
+> Starting with version 0.2.0, Python 3.10 support has been removed because it has
+> reached end of life (EOL). Python 3.15 is now supported.
+
 ## Install
 
 ```bash
