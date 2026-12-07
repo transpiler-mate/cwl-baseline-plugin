@@ -21,6 +21,11 @@ minimum SemVer increment. The analyzer checks public inputs and outputs in
 opposite compatibility directions, reports execution-environment changes, and
 requests review for behavior that static comparison cannot classify.
 
+!!! important "Python version support"
+
+    Starting with version 0.2.0, Python 3.10 support has been removed because it has
+    reached end of life (EOL). Python 3.15 is now supported.
+
 ```bash
 python -m pip install cwl-baseline-plugin
 transpiler-mate baseline current.cwl --previous released.cwl --output baseline.json
